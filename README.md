@@ -39,17 +39,19 @@ Tech Stack:
 
 •	Command-Line Interface (CLI)
 
-This project was built to understand:
+Project Goals:
 
-•	Internal workings of eBPF and kernel-space instrumentation
+• Collect low-overhead runtime telemetry
 
-•	How AI inference workloads behave at the OS/scheduler level
+• Characterize AI inference workloads
 
-•	Low-overhead telemetry collection techniques
+• Build datasets for RL-based scheduling
 
 Planned Features:
 
 •	Full kernel-space probe set (CPU cycles, memory bandwidth, cache events)
+
 •	Userspace collector and data aggregation pipeline
+
 •	Structured telemetry output for downstream RL training
 
